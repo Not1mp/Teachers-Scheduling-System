@@ -16,8 +16,7 @@ A full-stack institutional web application built to automate timetable managemen
   - [🏢 Head of Department (HOD)](#2--head-of-department-hod-dashboard)
   - [👨‍🏫 Teacher](#3--teacher-dashboard)
 - [⚙️ System Architecture & Tech Stack](#-system-architecture--tech-stack)
-- [🗄️ Database Architecture & Storage Location](#️-database-architecture--storage-location)
-  - [Physical Storage Location on Disk](#where-is-the-database-stored-on-disk)
+- [🗄️ Database Architecture](#️-database-architecture)
   - [Entity-Relationship & Tables](#database-tables--schema)
   - [Scheduling Rules & Conflict Prevention Engine](#intelligent-scheduling-rules--constraints)
 - [🚀 Quick Start & Installation Guide](#-quick-start--installation-guide)
@@ -67,17 +66,7 @@ graph TD
 
 ---
 
-## 🗄️ Database Architecture & Storage Location
-
-### Where is the Database Stored on Disk?
-
-The application connects to a MySQL 8.0 service running locally. On your Windows machine, MySQL physically stores the database files in:
-
-```
-C:\ProgramData\MySQL\MySQL Server 8.0\Data\teacher_scheduling\
-```
-
-> ℹ️ **Note on `C:\ProgramData`**: This is a hidden Windows system directory. To view it in File Explorer, enable **View > Show > Hidden items**. Inside, MySQL stores data as InnoDB tablespace files (`.ibd` and table metadata).
+## 🗄️ Database Architecture
 
 ### Database Tables & Schema
 
